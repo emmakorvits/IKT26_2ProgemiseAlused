@@ -14,5 +14,7 @@ Projekti eesmärk on luua lihtne programm, mis aitab kasutajal oma igapäevaseid
 
 3\. Vaata tulemust ja salvesta muudatus.
 
+\## Piirangud
 
+Programm on mõeldud lihtsaks ülesannete haldamiseks. See ei toeta mitme kasutaja vahelist andmete jagamist ning vajab töötamiseks sobivat käivituskeskkonda.
 
