@@ -8,7 +8,7 @@ Projekti eesmärk on luua lihtne programm, mis aitab kasutajal oma igapäevaseid
 
 \## Kasutamine
 
-1\. Ava projekti fail või veebileht.
+1\. Ava programm failist repos -> IKT26\_2ProgemiseAlused -> README
 
 2\. Sisesta vajalik info või vali sobiv tegevus.
 
