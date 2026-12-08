@@ -4,17 +4,16 @@
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Sisesta enda nimi");
-            string name = Console.ReadLine();
+            Console.WriteLine("Mis on sinu punktid?");
+            int punktid = int.Parse(Console.ReadLine());
 
-            if (name != "")
+            if (punktid >= 50)
             {
-                Console.WriteLine("Tere, " + name);
+                Console.WriteLine("Tulemus: arvestatud");
             }
             else
             {
-                Console.BackgroundColor = ConsoleColor.Red;
-                Console.WriteLine("tere, tundmatu! ERROR");
+                Console.WriteLine("Tulemus: harjuta veel");
             }
         }
     }
